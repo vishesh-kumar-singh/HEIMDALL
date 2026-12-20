@@ -238,7 +238,7 @@ If you find Heimdall useful in your research, please cite:
 ```bibtex
 @inproceedings{singh2026heimdall,
   title     = {Heimdall: Seeing Through Spurious Reasoning in Large Language Models},
-  author    = {Vishesh Kumar Singh and Ishita Rane and Kushagra Baingaha and Ratan S Bhagavati and Saumya Shreyasee and Abhinav Kshitij and Saarthak Upadhyay and Animesh Mahasuar and Chaitanya Malhotra and Archi Mawandia and Priyansh Paliwal},
+  author    = {Vishesh Kumar Singh and Ishita Rane and Kushagra Baingaha and Ratan S Bhagavati and Saumya Shreyasee and Abhinav Kshitij and Saarthak Upadhyay and Animesh Mahasuar and Chaitanya Malhotra and Archi and Priyansh Paliwal},
   booktitle = {NeurIPS 2026 AIMO Interpretability Challenge},
   year      = {2026},
   url       = {https://openreview.net/forum?id=NHONE52IiG}
